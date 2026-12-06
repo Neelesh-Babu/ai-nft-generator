@@ -17,3 +17,14 @@ The supplied Solidity contract explicitly declares `UNLICENSED`; no repository-w
 ## Validation
 
 Run `python tools/check_project.py` for JSON, file-presence and empty-example-credential checks. Dependency resolution, smart-contract compilation and tests are intentionally not run in this batch; no token, wallet, live API or deployment is needed. A production system would need a secure server-side credential boundary and dependency review.
+
+<!-- aitokeniartverse-historical-demo -->
+## AiTokeniartverse — historical project demonstration (2024)
+
+The original AiTokeniartverse artwork interface demonstrated text-prompt image generation and a local Hardhat mint-request workflow. The screenshots below are historical recordings, not a fresh execution of this repository.
+
+![Original AiTokeniartverse artwork demonstration](docs/demo/generated-artwork.png)
+
+[View the original wallet, mint-request and artwork walkthrough](docs/demo/README.md).
+
+The broader historical platform also included document tokenization; that Ethereum document module is not included in this repository. Existing source attribution and licensing notices apply. Current checks do not establish end-to-end execution or mainnet deployment.
