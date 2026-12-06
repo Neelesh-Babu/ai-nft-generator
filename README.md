@@ -28,3 +28,8 @@ The original AiTokeniartverse artwork interface demonstrated text-prompt image g
 [View the original wallet, mint-request and artwork walkthrough](docs/demo/README.md).
 
 The broader historical platform also included document tokenization; that Ethereum document module is not included in this repository. Existing source attribution and licensing notices apply. Current checks do not establish end-to-end execution or mainnet deployment.
+
+<!-- aitokeniartverse-phase-relationship -->
+## AiTokeniartverse — Phase 1 and related work
+
+This repository represents Phase 1: AI-generated artwork and NFT creation. [Phase 2: Blockchain File Storage](https://github.com/Neelesh-Babu/blockchain-file-storage) is maintained separately and includes the historical document-upload demonstration alongside the Python blockchain core. Neither repository alone contains the entire original platform.
